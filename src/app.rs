@@ -14,7 +14,7 @@ pub struct App {
 impl App {
     pub fn new() -> Self {
         let app = Application::builder()
-            .application_id("application.le_browser")
+            .application_id("application.tilde")
             .build();
         App { app }
     }
@@ -86,7 +86,7 @@ impl App {
             // Create window with the overlay (tabs + command palette)
             let win = ui::window::build_window(
                 app,
-                "le browser",
+                "tilde",
                 command_palette.borrow().widget().clone(),
             );
 
